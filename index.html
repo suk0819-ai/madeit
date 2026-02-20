@@ -3,12 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
+  <title>로또 번호 생성기 (Lotto Generator)</title>
   <link href='/style.css' rel='stylesheet'>
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
+  <div class="theme-switch-wrapper">
+    <button id="theme-toggle">모드 전환</button>
+  </div>
+
+  <div class="container">
+    <h1>로또 번호 생성기</h1>
+    <div id="lotto-numbers" class="numbers-container">
+      <div class="number-placeholder">행운의 번호를 확인하세요!</div>
+    </div>
+    <button id="generate-btn">번호 생성하기</button>
+  </div>
+
   <script defer type="text/javascript" src="/main.js"></script>
 </body>
 </html>
