@@ -1,0 +1,8 @@
+# Logs
+*.log
+firebase-debug.log
+
+# Editor/OS
+.vscode/
+.idx/
+.DS_Store
